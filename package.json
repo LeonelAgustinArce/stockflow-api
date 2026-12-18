@@ -13,18 +13,21 @@
     "url": "git+https://github.com/LeonelAgustinArce/stockflow-api.git"
   },
   "keywords": [],
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/LeonelAgustinArce/stockflow-api/issues"
   },
   "homepage": "https://github.com/LeonelAgustinArce/stockflow-api#readme",
   "dependencies": {
+    "@prisma/adapter-mariadb": "^7.10.1",
+    "@prisma/client": "^7.10.1",
     "dotenv": "^18.0.10",
     "express": "^5.3.0"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
+    "prisma": "^7.10.1",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2"
   }
